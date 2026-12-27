@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/status-in%20development-b4472c" alt="Status: in development">
+  <img src="media/status-badge.svg" alt="Status: in development">
 </p>
 
 <p align="center">
